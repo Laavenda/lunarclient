@@ -1,46 +1,47 @@
 {
     "id": "laavenda",
     "name": "Laavenda",
-    "description": "A crystal pvp network",
+    "description": "German minigame network with Bedwars, ClanWars, SkyWars, Cores and more",
     "addresses": [
         "laavenda.de"
     ],
     "primaryAddress": "laavenda.de",
     "minecraftVersions": [
         "1.21.*",
-        "26.2.*"
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "1.21.11",
-    "primaryColor": "#D0A8F5",
-    "secondaryColor": "#8B44E0",
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#B57EDC",
+    "secondaryColor": "#9B6FD6",
     "primaryLanguage": "de",
     "languages": [
-        "de"
+        "de",
+        "en"
     ],
     "primaryRegion": "EU",
     "regions": [
         "EU"
     ],
     "gameTypes": [
-        "Crystal PvP",
-        "PvP",
         "Minigames",
-        "UHC",
-        "Practice",
-        "KitPvP"
+        "PvP",
+        "Competitive"
     ],
-    "primaryGameType": "PvP",
+    "primaryGameType": "Minigames",
     "website": "https://laavenda.de",
-    "store": "https://store.laavenda.de",
+    "store": "https://shop.laavenda.de",
     "compliance": {
         "privacyPolicy": "https://laavenda.de/datenschutz",
-        "termsOfService": "https://laavenda.de/agb"
+        "support": "https://laavenda.de/faq"
     },
     "socials": {
-        "youtube": "@laavenda",
-        "tiktok": "@laavendade",
         "twitter": "laavendade",
-        "discord": "https://www.discord.gg/vVdHTb7PFd"
+        "discord": "https://discord.gg/HXSgxcVYtB",
+        "youtube": "@laavendade",
+        "tiktok": "@laavendade"
     },
-    "crossplay": false
+    "crossplay": true
 }
